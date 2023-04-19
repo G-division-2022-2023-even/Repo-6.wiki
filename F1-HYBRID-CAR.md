@@ -1,4 +1,4 @@
-| **S.No | Requirements | Objective   | Functions | Constraints |
+| **S.No | Requirements | Objective   | Constraints | Functions |
 |------|-----------------------------------|---------------|-----------------|----------------|
 | 1 | Battery capacity must be 120 AHr | | C | |
 | 2 | F1 hybrid car | O | | |
@@ -28,9 +28,9 @@
 | 26 | DRS | | | F |
 | 27 | GPS Tracker | | | F |
 | 28 | minimum ground clearance | O | | |
-| 29 | V14 engine | | | C | 
+| 29 | V14 engine | |C |  | 
 | 30 | moderate space occupancy | O | | | 
 | 31 | high sensitive sensors | O | | |
 | 32 | easily shiftable modes | O | | |
-| 33 | 180' degree handle bar rotation | | F | | 
-| 34 | easily accessable button,sensors,functions | | F | | 
+| 33 | 180' degree handle bar rotation | |  | F | 
+| 34 | easily accessable button,sensors,functions | |  | F | 
