@@ -8,6 +8,10 @@
 ## 10.2 Process Failure  and Model Effect Analysis:
 | Process Step/Input | Potential Failure Mode | Potential Failure Effects | S | Potential Causes | O | Current Control | D | RPN |
 |:------------------:|:----------------------:|:-------------------------:|:-:|:----------------:|:-:|:---------------:|:-:|:---:|
+| Aligning of Rack and Pinion | Pinion will not move the Rack | Tiles will not be pushed on to the conveyer Belt efficiently  | 6 | Improper alignment of Rack and Pinion | 7 | Current Control | 3 | 126 |
+| Wrapping Conveyer Belt | Belt will not rotate efficiently | Tiles placed on belt will not move to required speed  | 6 | Belt has not been tightly Wrapped | 7 | Visual inspection if there is any slack | 4 | 168 |
+
+
 
 
 
